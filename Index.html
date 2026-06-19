@@ -1,1 +1,67 @@
-creates index.html file
+<!DOCTYPE html>
+<html>
+ <head>
+    <title>Registration Form</title>
+ </head>
+  <body>
+      <h1>Student Registration Form</h1>
+     <form>
+      <label for="name">Name:</label>
+       <input type="text" name="name" required>
+       <br><br>
+
+      <label for="email">Email:</label>
+       <input type="email" name="email" required>
+       <br><br>
+
+      <label for="password">Password:</label>
+       <input type="password" name="password" required>
+       <br><br>
+
+      <label for="phone">Phone:</label>
+       <input type="tel" name="phone">
+       <br><br>
+
+      <label for="gender">Gender:</label>
+       <input type="radio" name="gender" value="Male"> Male
+       <input type="radio" name="gender" value="Female"> Female
+       <br><br>
+
+      <label for="department">Department:</label>
+        <select name="department">
+         <option>CSE</option>
+         <option>IT</option>
+         <option>ECE</option>
+         <option>EEE</option>
+         <option>Mechanical</option>
+         <option>Civil</option>
+         <option>Biotechnology</option>
+         <option>AL&DS</option>
+         <option>AI&ml</option>
+         <option>Auto Mobile</option>
+       </select>
+       <br><br>
+
+     <label for="skills">Skills:</label>
+       <input type="checkbox" name="skill1"> HTML
+       <input type="checkbox" name="skill2"> CSS
+       <input type="checkbox" name="skill3"> JavaScript
+       <input type="checkbox" name="skill4"> Python
+       <input type="checkbox" name="skill5"> Java
+       <input type="checkbox" name="skill6"> C++
+       <br><br>
+
+     <label for="dob">Date of Birth:</label>
+      <input type="date" name="dob">
+      <br><br>
+
+     <label for="address">Address:</label>
+      <br>
+      <textarea rows="4" cols="30"></textarea>
+      <br><br>
+
+      <input type="submit" value="Register">
+      <input type="reset" value="Clear">
+     </form>
+   </body>
+ </html>
